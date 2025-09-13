@@ -1,0 +1,5 @@
+# Core dependencies (tkinter is usually included with Python)
+# Optional dependencies for enhanced functionality:
+pyttsx3>=2.90          # Text-to-speech support
+mysql-connector-python>=8.0.0  # MariaDB/MySQL database support
+python-dateutil>=2.8.0 # Enhanced date parsing
